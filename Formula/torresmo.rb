@@ -5,21 +5,21 @@
 class Torresmo < Formula
   desc "A container orchestrator for local development"
   homepage "https://github.com/franchialan/torresmo"
-  version "0.7.0"
+  version "0.7.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/franchialan/torresmo/releases/download/v0.7.0/torresmo_0.7.0_darwin_amd64.tar.gz"
-      sha256 "8097ddccb6af8ac25f45c59069db89182a5b4f18fffbd9a25d1325b4d638ca50"
+      url "https://github.com/franchialan/torresmo/releases/download/v0.7.1/torresmo_0.7.1_darwin_amd64.tar.gz"
+      sha256 "7d3a8836fa4ff99bc5e78f8dad2d3ac93b44697a4e9c2649c6f011ae1ec311e7"
 
       define_method(:install) do
         bin.install "torresmo"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/franchialan/torresmo/releases/download/v0.7.0/torresmo_0.7.0_darwin_arm64.tar.gz"
-      sha256 "cc045a0019811ab3a967ecbe33794d064eadc0ef7e5ba519b974cea764232d84"
+      url "https://github.com/franchialan/torresmo/releases/download/v0.7.1/torresmo_0.7.1_darwin_arm64.tar.gz"
+      sha256 "d4f6f3ed1c6120ffe9660205170cece4d79a0684883f81269669d6cfa71fbba6"
 
       define_method(:install) do
         bin.install "torresmo"
@@ -29,15 +29,15 @@ class Torresmo < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/franchialan/torresmo/releases/download/v0.7.0/torresmo_0.7.0_linux_amd64.tar.gz"
-      sha256 "36e51e48440960af19c7d354d864f8215fff484faf1b7e21ca67dd630306588a"
+      url "https://github.com/franchialan/torresmo/releases/download/v0.7.1/torresmo_0.7.1_linux_amd64.tar.gz"
+      sha256 "e3d871398c3367522e1fd6e834b86b56ba96bd1118358dd106453025e3668d7a"
       define_method(:install) do
         bin.install "torresmo"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/franchialan/torresmo/releases/download/v0.7.0/torresmo_0.7.0_linux_arm64.tar.gz"
-      sha256 "640e518c865a01e8d59b7273452e1863b25f366089c38ffcf6a261bba04ecc04"
+      url "https://github.com/franchialan/torresmo/releases/download/v0.7.1/torresmo_0.7.1_linux_arm64.tar.gz"
+      sha256 "c7d8a22a75c6d156e55176ced92b398a2f4d757a8eeb29eb124088064c1fdb2f"
       define_method(:install) do
         bin.install "torresmo"
       end
