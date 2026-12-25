@@ -5,21 +5,21 @@
 class Torresmo < Formula
   desc "A container orchestrator for local development"
   homepage "https://github.com/franchialan/torresmo"
-  version "0.7.1"
+  version "0.9.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/franchialan/torresmo/releases/download/v0.7.1/torresmo_0.7.1_darwin_amd64.tar.gz"
-      sha256 "7d3a8836fa4ff99bc5e78f8dad2d3ac93b44697a4e9c2649c6f011ae1ec311e7"
+      url "https://github.com/franchialan/torresmo/releases/download/v0.9.0/torresmo_0.9.0_darwin_amd64.tar.gz"
+      sha256 "b2a0e2ddd01bd27e21a12e00e0dd496e0f2ce70b2cad54d7aeae17c399b6b3a9"
 
       define_method(:install) do
         bin.install "torresmo"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/franchialan/torresmo/releases/download/v0.7.1/torresmo_0.7.1_darwin_arm64.tar.gz"
-      sha256 "d4f6f3ed1c6120ffe9660205170cece4d79a0684883f81269669d6cfa71fbba6"
+      url "https://github.com/franchialan/torresmo/releases/download/v0.9.0/torresmo_0.9.0_darwin_arm64.tar.gz"
+      sha256 "f84f0e05a5ef227dfc51a8b86c71fe282fe7adec232e7fb4360afdbe91dc64b2"
 
       define_method(:install) do
         bin.install "torresmo"
@@ -29,15 +29,15 @@ class Torresmo < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/franchialan/torresmo/releases/download/v0.7.1/torresmo_0.7.1_linux_amd64.tar.gz"
-      sha256 "e3d871398c3367522e1fd6e834b86b56ba96bd1118358dd106453025e3668d7a"
+      url "https://github.com/franchialan/torresmo/releases/download/v0.9.0/torresmo_0.9.0_linux_amd64.tar.gz"
+      sha256 "78cfeb12b2b1429c4376556aad6d0d4762be7dc7c54be4d0bae48f68670d252f"
       define_method(:install) do
         bin.install "torresmo"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/franchialan/torresmo/releases/download/v0.7.1/torresmo_0.7.1_linux_arm64.tar.gz"
-      sha256 "c7d8a22a75c6d156e55176ced92b398a2f4d757a8eeb29eb124088064c1fdb2f"
+      url "https://github.com/franchialan/torresmo/releases/download/v0.9.0/torresmo_0.9.0_linux_arm64.tar.gz"
+      sha256 "ea33818ac388d42ead0c2ad802d52328eee42b28fe0e996e06f0ad4c1f56bb72"
       define_method(:install) do
         bin.install "torresmo"
       end
